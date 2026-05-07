@@ -1,0 +1,83 @@
+/* Definição da Paleta de Cores em Variáveis Globais */
+:root {
+    --cor-primaria: #e67e22;      /* Laranja para o tema da cenoura */
+    --cor-secundaria: #5c3a21;    /* Marrom para o tema do chocolate */
+    --cor-fundo: #fdfbf7;         /* Fundo neutro e claro para contraste */
+    --cor-texto: #333333;         /* Cinza escuro para melhor legibilidade */
+    --cor-fundo-cartao: #ffffff;  /* Fundo branco para as seções */
+}
+
+/* Reset básico (Box Model) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+/* Fontes de Títulos */
+h1, h2, h3 {
+    font-family: 'Merriweather', serif;
+    color: var(--cor-secundaria);
+}
+
+/* Estilização do Header */
+header {
+    background-color: var(--cor-primaria);
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Container Principal Responsivo */
+.container {
+    max-width: 800px; /* Evita que o texto fique muito largo em telas grandes */
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* Imagem Responsiva */
+.imagem-receita {
+    width: 100%; /* Adapta-se ao tamanho do container */
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    margin-bottom: 2rem;
+}
+
+/* Estilização das Seções */
+section {
+    background-color: var(--cor-fundo-cartao);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid var(--cor-primaria);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+/* Layout dos Ingredientes usando Flexbox */
+.colunas-ingredientes {
+    display: flex;
+    flex-wrap: wrap
